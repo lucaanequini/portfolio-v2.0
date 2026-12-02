@@ -1,6 +1,6 @@
 'use client'
 
-import { ArrowUpRight, Plus, Sparkles } from 'lucide-react'
+import { ArrowUpRight, Code2, Plus } from 'lucide-react'
 
 import { links } from '@/constants/content'
 import { useCopy, useTranslator } from '@/hooks/use-translator'
@@ -23,7 +23,7 @@ export function Services() {
                 {t.items.map((item, index) => (
                     <li key={item.name} className="reveal" data-featured={item.featured ?? false} style={{ '--d': index % 2 } as React.CSSProperties}>
                         <span className="services-num" aria-hidden>
-                            {item.featured ? <Sparkles size={18} /> : null}
+                            {item.featured ? <Code2 size={18} /> : null}
                             {String(index + 1).padStart(2, '0')}
                         </span>
                         <h4>{item.name}</h4>

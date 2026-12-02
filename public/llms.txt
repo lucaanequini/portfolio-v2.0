@@ -6,13 +6,11 @@ Portuguese version of the site: / · English version: /en
 
 ## Services (freelance)
 
-- AI search optimisation (GEO): making new or existing sites easy for ChatGPT, Gemini, Claude and Perplexity to understand, quote and recommend, with structured data, clear content about the business, FAQs, llms.txt and technical SEO
-- Landing pages and websites: fast sites with motion and design care, shipped optimised for Google and for AI recommendations (e.g. BAV, VetSolo launch site)
+- End-to-end software engineering: the whole build with one person, from requirements and architecture to interface, API, database, deploy and upkeep, up to distributed and real-time platforms (C#, .NET, Go, Node.js, React, Next.js, PostgreSQL)
+- AI-optimised landing pages and websites: fast sites with motion and design care (e.g. BAV, VetSolo launch site), shipped ready for Google and for being read, quoted and recommended by ChatGPT, Gemini, Claude and Perplexity (GEO: structured data, clear content, FAQs, llms.txt, technical SEO); also done for existing sites
 - Platforms and SaaS: web systems with login, plans, payments and an admin panel (e.g. Ion Prop)
 - Web and mobile apps: web, Android and iOS on one codebase with .NET MAUI (e.g. VetSolo)
-- Automations and integrations: automating repetitive tasks and connecting systems, spreadsheets and services through APIs
-- AI agents: assistants and agents connected to a client's data, with Azure OpenAI, Semantic Kernel and RAG
-- APIs and real-time systems: back-ends in .NET, Go or Node.js with PostgreSQL; live dashboards over SignalR and WebSocket
+- Automations and AI agents: automating repetitive tasks, connecting systems through APIs, and agents with Azure OpenAI and RAG over a client's data
 
 ## Hire / contact
 
