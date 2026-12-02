@@ -55,8 +55,8 @@ export function StructuredData({ language }: { language: Language }) {
                 '@type': 'ProfessionalService',
                 '@id': service,
                 name: language === 'pt'
-                    ? 'Luca Anequini: sites, plataformas, apps, automações e agentes de IA'
-                    : 'Luca Anequini: websites, platforms, apps, automations and AI agents',
+                    ? 'Luca Anequini: landing pages e sites otimizados para IA, plataformas, apps, automações e agentes de IA'
+                    : 'Luca Anequini: AI-optimised landing pages and websites, platforms, apps, automations and AI agents',
                 description: page.description,
                 url,
                 image: `${site.url}/portrait.jpg`,

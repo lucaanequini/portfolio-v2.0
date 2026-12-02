@@ -272,12 +272,12 @@ export const copy = {
             also: 'Ao mesmo tempo:',
         },
         services: {
-            title1: 'Como',
-            title2: 'ajudo',
+            title: 'Como posso ajudar',
             lead1: 'Sites, plataformas, apps e automações,',
-            lead2: 'feitos sob medida, da ideia ao deploy.',
+            lead2: 'feitos para serem achados no Google e recomendados pelas IAs.',
             items: [
-                { name: 'Sites e landing pages', body: 'Sites institucionais e landing pages rápidos, com animação e cuidado de design, prontos para aparecer no Google e nas buscas com IA. Como o da BAV e o do VetSolo.' },
+                { featured: true, name: 'Otimização para IA (GEO)', body: 'Seu site pronto para as buscas com IA: dados estruturados, conteúdo que as IAs conseguem ler e citar, llms.txt e SEO técnico, para a sua empresa aparecer quando alguém pede uma recomendação.' },
+                { name: 'Landing pages e sites', body: 'Landing pages e sites rápidos, com animação e cuidado de design, como o da BAV e o do VetSolo. Já saem otimizados para o Google e para serem recomendados pelo ChatGPT, Gemini e Perplexity.' },
                 { name: 'Plataformas e SaaS', body: 'Sistemas web com login, planos, pagamentos e painel administrativo, como a plataforma da Ion Prop.' },
                 { name: 'Apps web e mobile', body: 'Aplicativos para web, Android e iOS numa base só, como o VetSolo, feito em .NET MAUI.' },
                 { name: 'Automações e integrações', body: 'Tarefas repetitivas viram processos automáticos, e seus sistemas, planilhas e serviços passam a conversar por APIs.' },
@@ -287,7 +287,8 @@ export const copy = {
             faqTitle: 'Perguntas frequentes',
             faqs: [
                 { q: 'Você aceita projetos freelance?', a: 'Sim. Além do meu trabalho como engenheiro de software na Robotec Solutions, desenvolvo projetos para clientes próprios desde 2025, de ponta a ponta: do levantamento de requisitos ao deploy e à manutenção.' },
-                { q: 'Que tipo de projeto você faz?', a: 'Sites e landing pages, plataformas web e SaaS, apps web e mobile, APIs, automações, integrações entre sistemas e agentes de IA.' },
+                { q: 'Que tipo de projeto você faz?', a: 'Landing pages e sites, plataformas web e SaaS, apps web e mobile, APIs, automações, integrações entre sistemas, agentes de IA e otimização de sites para buscas com IA.' },
+                { q: 'Você otimiza sites para aparecer nas respostas do ChatGPT e de outras IAs?', a: 'Sim. Além do SEO para o Google, faço a otimização para IA (GEO): dados estruturados, conteúdo claro sobre o que a empresa faz, perguntas frequentes e llms.txt, para que ChatGPT, Gemini, Claude e Perplexity entendam o seu negócio e possam recomendá-lo. Faço isso em sites novos e em sites que já existem.' },
                 { q: 'Você atende fora de São Paulo e no exterior?', a: 'Sim. Trabalho de forma remota com clientes de todo o Brasil e de fora, em português ou em inglês.' },
                 { q: 'Com quais tecnologias você trabalha?', a: 'React, Next.js e TypeScript no front-end; C#, .NET, Go e Node.js no back-end; PostgreSQL e outros bancos; .NET MAUI para apps; Azure OpenAI e Semantic Kernel para IA. A escolha segue o que o projeto pede.' },
                 { q: 'Como peço um orçamento?', a: 'Me mande um e-mail contando a sua ideia, ou me chame no LinkedIn. Eu respondo com as próximas etapas e uma proposta.' },
@@ -340,12 +341,12 @@ export const copy = {
             also: 'At the same time:',
         },
         services: {
-            title1: 'How I',
-            title2: 'help',
+            title: 'How I can help',
             lead1: 'Websites, platforms, apps and automations,',
-            lead2: 'made to measure, from idea to deploy.',
+            lead2: 'built to be found on Google and recommended by AI.',
             items: [
-                { name: 'Websites and landing pages', body: 'Fast business websites and landing pages, with motion and design care, ready to show up on Google and in AI search. Like the BAV and VetSolo sites.' },
+                { featured: true, name: 'AI search optimisation (GEO)', body: 'Your site ready for AI search: structured data, content AI engines can read and quote, llms.txt and technical SEO, so your business shows up when someone asks for a recommendation.' },
+                { name: 'Landing pages and websites', body: 'Fast landing pages and websites with motion and design care, like the BAV and VetSolo sites. They ship optimised for Google and for being recommended by ChatGPT, Gemini and Perplexity.' },
                 { name: 'Platforms and SaaS', body: 'Web systems with login, plans, payments and an admin panel, like the Ion Prop platform.' },
                 { name: 'Web and mobile apps', body: 'Apps for web, Android and iOS on one codebase, like VetSolo, built with .NET MAUI.' },
                 { name: 'Automations and integrations', body: 'Repetitive tasks become automatic processes, and your systems, spreadsheets and services talk to each other through APIs.' },
@@ -355,7 +356,8 @@ export const copy = {
             faqTitle: 'Questions',
             faqs: [
                 { q: 'Do you take on freelance projects?', a: 'Yes. Alongside my work as a software engineer at Robotec Solutions, I have built projects for my own clients since 2025, end to end: from gathering requirements to deploy and upkeep.' },
-                { q: 'What kind of projects do you build?', a: 'Websites and landing pages, web platforms and SaaS, web and mobile apps, APIs, automations, system integrations and AI agents.' },
+                { q: 'What kind of projects do you build?', a: 'Landing pages and websites, web platforms and SaaS, web and mobile apps, APIs, automations, system integrations, AI agents and AI search optimisation.' },
+                { q: 'Can you make my site show up in ChatGPT and other AI answers?', a: 'Yes. Beyond SEO for Google, I do AI search optimisation (GEO): structured data, clear content about what the business does, FAQs and llms.txt, so ChatGPT, Gemini, Claude and Perplexity understand your business and can recommend it. I do it on new sites and on existing ones.' },
                 { q: 'Do you work with clients outside São Paulo and abroad?', a: 'Yes. I work remotely with clients across Brazil and abroad, in Portuguese or English.' },
                 { q: 'Which technologies do you use?', a: 'React, Next.js and TypeScript on the front end; C#, .NET, Go and Node.js on the back end; PostgreSQL and other databases; .NET MAUI for apps; Azure OpenAI and Semantic Kernel for AI. The choice follows what the project needs.' },
                 { q: 'How do I get a quote?', a: 'Send me an email about your idea, or message me on LinkedIn. I will reply with the next steps and a proposal.' },

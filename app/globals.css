@@ -470,14 +470,19 @@ html.has-cursor, html.has-cursor * { cursor: none !important; }
   .footer > span:last-child { justify-self: start; text-align: left; }
 }
 
-/* ---------- Services: what a client can hire, then the first questions they ask ---------- */
-.services { padding: var(--section-y) var(--m) 0; color: var(--ink); }
-.services-title { display: flex; align-items: center; justify-content: center; gap: 0.1em; white-space: nowrap; }
-.services-lead { margin-top: var(--space-l); }
-.services-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: var(--space-l); }
+/* ---------- Services: the second half of About, what a client can hire, then the first questions they ask ---------- */
+.services { margin-top: var(--section-y); scroll-margin-top: calc(var(--nav-h) + 24px); }
+.services-kicker { font: 500 var(--step-small)/1 var(--text); letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+.services-lead { margin-top: 20px; }
+.services-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: var(--space-l); }
 .services-list li { display: flex; flex-direction: column; gap: 12px; padding: 28px; border-radius: var(--radius); background: var(--surface); box-shadow: inset 0 0 0 1px rgba(11, 13, 18, 0.07); }
-.services-num { font: 600 var(--step-small)/1 var(--display); color: var(--accent); letter-spacing: 0.02em; }
-.services-list h3 { font: 600 clamp(24px, 2vw, 32px)/1.05 var(--display); letter-spacing: -0.035em; }
+/* AI search optimisation leads the list: full width, on the accent */
+.services-list li[data-featured="true"] { grid-column: 1 / -1; padding: 36px; background: linear-gradient(160deg, var(--accent-hover) 0%, var(--accent) 100%); color: var(--accent-ink); box-shadow: var(--shadow); }
+.services-list li[data-featured="true"] p { color: var(--accent-ink); max-width: 60ch; }
+.services-list li[data-featured="true"] .services-num { color: var(--accent-ink); }
+.services-num { display: inline-flex; align-items: center; gap: 8px; font: 600 var(--step-small)/1 var(--display); color: var(--accent); letter-spacing: 0.02em; }
+.services-list h4 { margin: 0; font: 600 clamp(24px, 2vw, 32px)/1.05 var(--display); letter-spacing: -0.035em; }
+.services-list li[data-featured="true"] h4 { font-size: clamp(30px, 3vw, 48px); }
 .services-list p { color: var(--muted); line-height: 1.45; }
 .services-faq { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; margin-top: var(--space-l); }
 .services-faq-title { grid-column: 1 / 5; font: 600 clamp(32px, 3vw, 48px)/1 var(--display); letter-spacing: -0.045em; }
@@ -491,13 +496,11 @@ html.has-cursor, html.has-cursor * { cursor: none !important; }
 .services-faq details p { padding: 0 48px 24px 0; color: var(--muted); line-height: 1.5; }
 .services-cta { margin-top: 40px; }
 @media (max-width: 1000px) {
-  .services-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .services-faq { display: flex; flex-direction: column; gap: 32px; }
 }
 @media (max-width: 760px) {
-  .services-title { flex-wrap: wrap; justify-content: flex-start; }
   .services-list { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-  .services-list li { padding: 22px; }
+  .services-list li, .services-list li[data-featured="true"] { padding: 22px; }
   .services-faq details p { padding-right: 0; }
 }
 

@@ -3,7 +3,6 @@ import { TranslatorProvider } from '@/hooks/use-translator'
 import { Nav } from '@/components/site/nav'
 import { Hero } from '@/components/site/hero'
 import { Work } from '@/components/site/work'
-import { Services } from '@/components/site/services'
 import { About } from '@/components/site/about'
 import { Path } from '@/components/site/path'
 import { Contact } from '@/components/site/contact'
@@ -18,7 +17,6 @@ export function SitePage({ language }: { language: Language }) {
       <main>
         <Hero />
         <Work />
-        <Services />
         <About />
         <Path />
         <Contact />

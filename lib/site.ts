@@ -11,6 +11,8 @@ export const site = {
         'Full-stack development',
         'Web development',
         'Landing pages',
+        'Search engine optimization',
+        'Generative engine optimization',
         'SaaS',
         'Process automation',
         'API integration',
@@ -52,7 +54,7 @@ export const meta: Record<Language, LanguageMeta> = {
         locale: 'pt_BR',
         title: 'Luca Anequini | Desenvolvedor full-stack de sites, plataformas, apps e automações',
         description:
-            'Luca Anequini é desenvolvedor full-stack e engenheiro de software em São Paulo. Cria sites, landing pages, plataformas web e SaaS, apps web e mobile, APIs, automações e agentes de IA sob medida, para clientes do Brasil e do exterior. Peça um orçamento.',
+            'Luca Anequini é desenvolvedor full-stack e engenheiro de software em São Paulo. Cria landing pages e sites otimizados para o Google e para buscas com IA (GEO), plataformas web e SaaS, apps web e mobile, APIs, automações e agentes de IA sob medida, para clientes do Brasil e do exterior. Peça um orçamento.',
         keywords: [
             'desenvolvedor full-stack',
             'desenvolvedor freelancer',
@@ -64,6 +66,9 @@ export const meta: Record<Language, LanguageMeta> = {
             'desenvolvimento de aplicativos',
             'automação de processos',
             'agentes de IA',
+            'otimização para IA',
+            'GEO',
+            'SEO para IA',
             'desenvolvedor .NET',
             'desenvolvedor React',
             'desenvolvedor Next.js',
@@ -77,7 +82,7 @@ export const meta: Record<Language, LanguageMeta> = {
         locale: 'en_US',
         title: 'Luca Anequini | Full-stack Developer for Websites, Platforms, Apps and Automations',
         description:
-            'Luca Anequini is a full-stack developer and software engineer in São Paulo, Brazil. He builds custom websites, landing pages, web platforms and SaaS, web and mobile apps, APIs, automations and AI agents for clients in Brazil and worldwide. Get a quote.',
+            'Luca Anequini is a full-stack developer and software engineer in São Paulo, Brazil. He builds landing pages and websites optimised for Google and AI search (GEO), web platforms and SaaS, web and mobile apps, APIs, automations and AI agents for clients in Brazil and worldwide. Get a quote.',
         keywords: [
             'full-stack developer',
             'freelance developer',
@@ -90,6 +95,8 @@ export const meta: Record<Language, LanguageMeta> = {
             'app development',
             'process automation',
             'AI agents',
+            'AI search optimization',
+            'GEO',
             '.NET developer',
             'React developer',
             'Next.js developer',

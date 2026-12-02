@@ -36,8 +36,8 @@ export function Nav() {
 
     const items = [
         { href: '#trabalho', label: t.work },
-        { href: '#servicos', label: t.services },
         { href: '#sobre', label: t.about },
+        { href: '#servicos', label: t.services },
         { href: '#trajetoria', label: t.path },
         { href: '#contato', label: t.contact },
     ]

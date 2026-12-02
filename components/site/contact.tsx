@@ -46,8 +46,8 @@ export function Contact() {
                 <span>{footer.what}</span>
                 <nav aria-label={footer.nav}>
                     <a href="#trabalho">{nav.work}</a>
-                    <a href="#servicos">{nav.services}</a>
                     <a href="#sobre">{nav.about}</a>
+                    <a href="#servicos">{nav.services}</a>
                     <a href="#trajetoria">{nav.path}</a>
                     <a href="#contato">{nav.contact}</a>
                 </nav>

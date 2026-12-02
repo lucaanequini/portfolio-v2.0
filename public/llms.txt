@@ -1,12 +1,13 @@
 # Luca Anequini
 
-> Full-stack developer and software engineer in São Paulo, Brazil (full name Luca Anequini Antoniazzi). Builds custom websites and landing pages, web platforms and SaaS, web and mobile apps, APIs, automations and AI agents for clients in Brazil and worldwide, remotely, in Portuguese or English. Software engineer at Robotec Solutions; Computer Science graduate from Centro Universitário FEI.
+> Full-stack developer and software engineer in São Paulo, Brazil (full name Luca Anequini Antoniazzi). Builds landing pages and websites optimised for Google and AI search (GEO), web platforms and SaaS, web and mobile apps, APIs, automations and AI agents for clients in Brazil and worldwide, remotely, in Portuguese or English. Software engineer at Robotec Solutions; Computer Science graduate from Centro Universitário FEI.
 
 Portuguese version of the site: / · English version: /en
 
 ## Services (freelance)
 
-- Websites and landing pages: fast business sites and landing pages with motion and design care, built to rank on Google and show up in AI search (e.g. BAV, VetSolo launch site)
+- AI search optimisation (GEO): making new or existing sites easy for ChatGPT, Gemini, Claude and Perplexity to understand, quote and recommend, with structured data, clear content about the business, FAQs, llms.txt and technical SEO
+- Landing pages and websites: fast sites with motion and design care, shipped optimised for Google and for AI recommendations (e.g. BAV, VetSolo launch site)
 - Platforms and SaaS: web systems with login, plans, payments and an admin panel (e.g. Ion Prop)
 - Web and mobile apps: web, Android and iOS on one codebase with .NET MAUI (e.g. VetSolo)
 - Automations and integrations: automating repetitive tasks and connecting systems, spreadsheets and services through APIs
@@ -37,7 +38,7 @@ Portuguese version of the site: / · English version: /en
 
 ## Resumo em português
 
-Luca Anequini é desenvolvedor full-stack e engenheiro de software na Robotec Solutions, em São Paulo, formado em Ciência da Computação pela FEI. Como freelancer, cria sites e landing pages, plataformas web e SaaS, apps web e mobile, APIs, automações e agentes de IA para clientes do Brasil e do exterior, de forma remota. Para pedir orçamento: lucanequini@gmail.com ou LinkedIn.
+Luca Anequini é desenvolvedor full-stack e engenheiro de software na Robotec Solutions, em São Paulo, formado em Ciência da Computação pela FEI. Como freelancer, cria landing pages e sites otimizados para o Google e para buscas com IA (GEO), plataformas web e SaaS, apps web e mobile, APIs, automações e agentes de IA para clientes do Brasil e do exterior, de forma remota. Para pedir orçamento: lucanequini@gmail.com ou LinkedIn.
 
 ## Links
 

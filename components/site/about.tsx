@@ -8,6 +8,7 @@ import { ArrowUpRight } from 'lucide-react'
 import { certificates, links } from '@/constants/content'
 import { useCopy, useTranslator } from '@/hooks/use-translator'
 import { useSplitReveal } from '@/components/site/gsap'
+import { Services } from '@/components/site/services'
 
 // 0 before `from`, 1 after `to`, linear between (function transforms: see hero.tsx)
 const ramp = (value: number, from: number, to: number) => Math.min(Math.max((value - from) / (to - from), 0), 1)
@@ -76,6 +77,8 @@ export function About() {
                     <Image src="/portrait-cut.png" alt="" fill sizes="(max-width: 760px) 90vw, 40vw" />
                 </div>
             </div>
+
+            <Services />
         </section>
     )
 }
