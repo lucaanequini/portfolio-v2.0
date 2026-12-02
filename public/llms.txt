@@ -1,6 +1,25 @@
 # Luca Anequini Antoniazzi
 
-> Software Engineer at Robotec Solutions in São Paulo, Brazil, and Computer Science graduate from FEI (2022-2025). Builds distributed systems with C#, .NET, Blazor and real-time SignalR/WebSocket communication, and full-stack web applications with React, TypeScript, Next.js, Go and PostgreSQL.
+> Software Engineer at Robotec Solutions in São Paulo, Brazil, and Computer Science graduate from FEI (2022-2025). Builds distributed systems with C#, .NET, Blazor and real-time SignalR/WebSocket communication, and full-stack web applications with React, TypeScript, Next.js, Go and PostgreSQL. Available for freelance projects: websites and landing pages, web platforms and SaaS, apps, automations and integrations, APIs and real-time systems, for clients in Brazil and abroad (remote, in Portuguese or English).
+
+## Services (freelance)
+
+- Websites and landing pages: fast, responsive business websites, portfolios and landing pages, built to rank on Google and show up in AI search
+- Web platforms and systems: SaaS products, admin panels, dashboards and internal systems with login, permissions and a database
+- Apps: web apps that work on desktop and mobile, with a customer area, payments (Stripe, Mercado Pago) and a management panel
+- Automations and integrations: automating repetitive tasks and connecting systems, spreadsheets and services through APIs
+- APIs and back-end: REST APIs and back-ends with C#/.NET, Go or Node.js and PostgreSQL
+- Real-time systems: live monitoring, control and updates with WebSocket and SignalR
+
+## Hire / contact
+
+- Best way: the contact form at the end of the portfolio page (Portuguese: /, English: /en)
+- LinkedIn: https://www.linkedin.com/in/luca-anequini-antoniazzi/
+- Works remotely with clients across Brazil and worldwide, in Portuguese or English
+
+## Resumo em português
+
+Luca Anequini Antoniazzi é Engenheiro de Software na Robotec Solutions, em São Paulo, e formado em Ciência da Computação pela FEI. Atende como freelancer empresas e pessoas do Brasil e do exterior que precisam de sites e landing pages, plataformas web e SaaS, aplicativos, automações e integrações, APIs e sistemas em tempo real, com React, Next.js, TypeScript, C#/.NET, Go e PostgreSQL. Para pedir orçamento, use o formulário de contato do site ou o LinkedIn.
 
 ## About
 

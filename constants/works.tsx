@@ -27,7 +27,7 @@ export const works: ProjectType = {
         descriptionBr: 'Painel de administração, onde você pode gerenciar tudo sobre os produtos, ver os pedidos e visualizar um resumo de suas vendas.',
         techStack: ['TypeScript', 'React', 'NextJS', 'Prisma', 'PostgreSQL', 'Tailwind CSS'],
         link: 'https://ecommerce-admin-gamma-eight.vercel.app/',
-        github: 'https://ecommerce-admin-six-lac.vercel.app/',
+        github: null,
         imgUrl: '/ecommerce-admin.png'
     },
     jotion: {
@@ -45,7 +45,7 @@ export const works: ProjectType = {
         descriptionBr: 'Plataforma de cursos, inspirada na Netflix. Você pode criar uma conta, fazer login e assistir episódios de diferentes cursos, favoritar um episódio e muitas outras funcionalidades. Com o login de administrador, você também pode gerenciar tudo.',
         techStack: ['TypeScript', 'React', 'Bootstrap', 'Express', 'Sequelize', 'NodeJS', 'AdminJS', 'PostgreSQL'],
         link: null,
-        github: 'https://github.com/lucaanequini/onebitflix-backend/blob/main/package.json',
+        github: 'https://github.com/lucaanequini/onebitflix-backend',
         imgUrl: '/onebitflix.png'
     },
     onebitx: {

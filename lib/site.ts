@@ -7,7 +7,57 @@ export const siteConfig = {
     jobTitle: 'Software Engineer',
     title: 'Luca Antoniazzi | Software Engineer (.NET, Blazor, React, TypeScript, Go)',
     description:
-        'Portfolio of Luca Anequini Antoniazzi, Software Engineer at Robotec Solutions in São Paulo, Brazil. Computer Science graduate from FEI, building distributed systems with C#, .NET, Blazor and SignalR, and full-stack web apps with React, TypeScript, Next.js, Go and PostgreSQL.',
+        'Portfolio of Luca Anequini Antoniazzi, Software Engineer at Robotec Solutions in São Paulo, Brazil. Computer Science graduate from FEI, building distributed systems with C#, .NET, Blazor and SignalR, and full-stack web apps with React, TypeScript, Next.js, Go and PostgreSQL. Available for freelance projects: websites, web platforms, apps and automations.',
+    // Per-language copy for <title>, meta description and Open Graph.
+    // "/" is Portuguese and "/en" is English.
+    i18n: {
+        'pt-br': {
+            path: '/',
+            htmlLang: 'pt-BR',
+            locale: 'pt_BR',
+            title: 'Luca Antoniazzi | Desenvolvedor de sites, plataformas web, apps e automações',
+            description:
+                'Luca Anequini Antoniazzi, Engenheiro de Software em São Paulo, desenvolve sites, plataformas web, SaaS, apps, APIs e automações sob medida para empresas do Brasil e do exterior, com React, Next.js, TypeScript, C#/.NET, Go e PostgreSQL. Peça um orçamento.',
+            keywords: [
+                'desenvolvedor freelancer',
+                'programador freelancer São Paulo',
+                'criação de sites',
+                'desenvolvimento de sites',
+                'landing page',
+                'desenvolvimento de plataformas web',
+                'desenvolvimento de SaaS',
+                'desenvolvimento de aplicativos',
+                'automação de processos',
+                'integração de sistemas',
+                'desenvolvedor .NET',
+                'desenvolvedor React',
+                'desenvolvedor Next.js',
+            ],
+        },
+        en: {
+            path: '/en',
+            htmlLang: 'en',
+            locale: 'en_US',
+            title: 'Luca Antoniazzi | Freelance Developer for Websites, Web Platforms, Apps and Automations',
+            description:
+                'Luca Anequini Antoniazzi is a Software Engineer in São Paulo, Brazil, who builds custom websites, web platforms, SaaS, apps, APIs and automations for clients worldwide with React, Next.js, TypeScript, C#/.NET, Go and PostgreSQL. Get a quote.',
+            keywords: [
+                'freelance developer',
+                'freelance software engineer Brazil',
+                'hire web developer',
+                'website development',
+                'landing page development',
+                'web platform development',
+                'SaaS development',
+                'app development',
+                'process automation',
+                'API integration',
+                '.NET developer',
+                'React developer',
+                'Next.js developer',
+            ],
+        },
+    },
     locale: 'en_US',
     alternateLocale: 'pt_BR',
     github: 'https://github.com/lucaanequini',

@@ -60,8 +60,11 @@ export const Navbar = () => {
                 <a href='#home' className="border-b-2 border-transparent hover:border-b-2 hover:text-blue/70 hover:border-blue transition duration-300">
                     Home
                 </a>
+                <a href='#services' className="border-b-2 border-transparent hover:border-b-2 hover:text-blue/70 hover:border-blue transition duration-300">
+                    {language === 'en' ? 'Services' : 'Serviços'}
+                </a>
                 <a href='#bio' className="border-b-2 border-transparent hover:border-b-2 hover:text-blue/70 hover:border-blue transition duration-300">
-                    About
+                    {language === 'en' ? 'About' : 'Sobre'}
                 </a>
                 <a href='#works' className="border-b-2 border-transparent hover:border-b-2 hover:text-blue/70 hover:border-blue transition duration-300">
                     {language === 'en' ? 'Works' : 'Projetos'}
@@ -77,7 +80,7 @@ export const Navbar = () => {
                 </Button>
                 <a href='#contact'>
                     <Button variant='blue'>
-                        {language === 'en' ? 'Contact' : 'Contato'}
+                        {language === 'en' ? 'Get a quote' : 'Pedir orçamento'}
                     </Button>
                 </a>
             </div>

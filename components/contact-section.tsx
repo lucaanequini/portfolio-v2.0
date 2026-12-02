@@ -34,20 +34,20 @@ export const ContactSection = () => {
                             </p>
                             <p className="text-justify">
                                 {language === 'en' ?
-                                    "If you are interested in working with me, or have any opportunity, please fill out this form. Or just send a message on one of my networks below!"
+                                    "Need a website, a web platform, an app or an automation? Tell me about your project in this form and I'll get back to you with the next steps. You can also message me on LinkedIn or WhatsApp below."
                                     :
-                                    'Se você está interessado em trabalhar comigo, ou tem alguma oportunidade, por favor preencha este formulário. Ou apenas envie uma mensagem em uma das minhas redes abaixo!'
+                                    'Precisa de um site, uma plataforma web, um app ou uma automação? Me conte sobre o seu projeto neste formulário e eu retorno com os próximos passos. Se preferir, me chame no LinkedIn ou no WhatsApp abaixo.'
                                 }
                             </p>
                             <p>
-                                {language === 'en' ? "Thank's, hope see you soon!" : 'Obrigado, espero te ver em breve!'}
+                                {language === 'en' ? "Thanks, hope to talk soon!" : 'Obrigado, até breve!'}
                             </p>
                             <div className="flex flex-col sm:flex-row gap-x-3 gap-y-2 items-center">
                                 <div className="flex gap-x-3">
-                                    <Link href='https://www.linkedin.com/in/luca-anequini-antoniazzi/' target="_blank">
+                                    <Link href='https://www.linkedin.com/in/luca-anequini-antoniazzi/' target="_blank" aria-label="LinkedIn">
                                         <Button variant='blue'><LinkedInLogoIcon className='w-6 h-6' /></Button>
                                     </Link>
-                                    <Link href='https://wa.me/11942948562' target='_blank'>
+                                    <Link href='https://wa.me/5511942948562' target='_blank' aria-label="WhatsApp">
                                         <Button variant='blue'><ChatBubbleIcon className='w-6 h-6' /></Button>
                                     </Link>
                                 </div>

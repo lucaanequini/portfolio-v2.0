@@ -47,6 +47,12 @@ export const MobileSidebar = () => {
                         >
                             Home
                         </a>
+                        <a href='#services'
+                            onClick={closeSheet}
+                            className="border-b-2 border-transparent hover:border-b-2 hover:text-blue/70 hover:border-blue transition duration-300"
+                        >
+                            {language === 'en' ? 'Services' : 'Serviços'}
+                        </a>
                         <a href='#bio'
                             onClick={closeSheet}
                             className="border-b-2 border-transparent hover:border-b-2 hover:text-blue/70 hover:border-blue transition duration-300"
