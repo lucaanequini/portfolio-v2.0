@@ -230,7 +230,7 @@ export const links = {
 
 export const copy = {
     pt: {
-        nav: { work: 'Trabalho', about: 'Sobre', path: 'Trajetória', contact: 'Contato', switch: 'EN', switchLabel: 'Read in English', menu: 'Menu', close: 'Fechar', label: 'Navegação' },
+        nav: { work: 'Trabalho', services: 'Serviços', about: 'Sobre', path: 'Trajetória', contact: 'Contato', switch: 'EN', switchLabel: 'Read in English', menu: 'Menu', close: 'Fechar', label: 'Navegação' },
         hero: {
             name: 'Luca Anequini',
             lead1: 'Desenvolvedor full-stack.',
@@ -271,13 +271,35 @@ export const copy = {
             ruler: 'Linha do tempo',
             also: 'Ao mesmo tempo:',
         },
+        services: {
+            title1: 'Como',
+            title2: 'ajudo',
+            lead1: 'Sites, plataformas, apps e automações,',
+            lead2: 'feitos sob medida, da ideia ao deploy.',
+            items: [
+                { name: 'Sites e landing pages', body: 'Sites institucionais e landing pages rápidos, com animação e cuidado de design, prontos para aparecer no Google e nas buscas com IA. Como o da BAV e o do VetSolo.' },
+                { name: 'Plataformas e SaaS', body: 'Sistemas web com login, planos, pagamentos e painel administrativo, como a plataforma da Ion Prop.' },
+                { name: 'Apps web e mobile', body: 'Aplicativos para web, Android e iOS numa base só, como o VetSolo, feito em .NET MAUI.' },
+                { name: 'Automações e integrações', body: 'Tarefas repetitivas viram processos automáticos, e seus sistemas, planilhas e serviços passam a conversar por APIs.' },
+                { name: 'Agentes de IA', body: 'Assistentes e agentes com IA ligados aos seus dados, com Azure OpenAI, Semantic Kernel e RAG, o que construo hoje para robôs autônomos.' },
+                { name: 'APIs e sistemas em tempo real', body: 'Back-ends em .NET, Go ou Node.js com PostgreSQL, e painéis que atualizam ao vivo via SignalR e WebSocket.' },
+            ],
+            faqTitle: 'Perguntas frequentes',
+            faqs: [
+                { q: 'Você aceita projetos freelance?', a: 'Sim. Além do meu trabalho como engenheiro de software na Robotec Solutions, desenvolvo projetos para clientes próprios desde 2025, de ponta a ponta: do levantamento de requisitos ao deploy e à manutenção.' },
+                { q: 'Que tipo de projeto você faz?', a: 'Sites e landing pages, plataformas web e SaaS, apps web e mobile, APIs, automações, integrações entre sistemas e agentes de IA.' },
+                { q: 'Você atende fora de São Paulo e no exterior?', a: 'Sim. Trabalho de forma remota com clientes de todo o Brasil e de fora, em português ou em inglês.' },
+                { q: 'Com quais tecnologias você trabalha?', a: 'React, Next.js e TypeScript no front-end; C#, .NET, Go e Node.js no back-end; PostgreSQL e outros bancos; .NET MAUI para apps; Azure OpenAI e Semantic Kernel para IA. A escolha segue o que o projeto pede.' },
+                { q: 'Como peço um orçamento?', a: 'Me mande um e-mail contando a sua ideia, ou me chame no LinkedIn. Eu respondo com as próximas etapas e uma proposta.' },
+            ],
+        },
         contact: {
             lead: 'Tem um produto para tirar do papel? Me escreve.',
         },
         footer: { what: 'Luca Anequini, desenvolvedor full-stack', nav: 'Rodapé' },
     },
     en: {
-        nav: { work: 'Work', about: 'About', path: 'Experience', contact: 'Contact', switch: 'PT', switchLabel: 'Ler em português', menu: 'Menu', close: 'Close', label: 'Navigation' },
+        nav: { work: 'Work', services: 'Services', about: 'About', path: 'Experience', contact: 'Contact', switch: 'PT', switchLabel: 'Ler em português', menu: 'Menu', close: 'Close', label: 'Navigation' },
         hero: {
             name: 'Luca Anequini',
             lead1: 'Full-stack developer.',
@@ -316,6 +338,28 @@ export const copy = {
             older: 'Older',
             ruler: 'Timeline',
             also: 'At the same time:',
+        },
+        services: {
+            title1: 'How I',
+            title2: 'help',
+            lead1: 'Websites, platforms, apps and automations,',
+            lead2: 'made to measure, from idea to deploy.',
+            items: [
+                { name: 'Websites and landing pages', body: 'Fast business websites and landing pages, with motion and design care, ready to show up on Google and in AI search. Like the BAV and VetSolo sites.' },
+                { name: 'Platforms and SaaS', body: 'Web systems with login, plans, payments and an admin panel, like the Ion Prop platform.' },
+                { name: 'Web and mobile apps', body: 'Apps for web, Android and iOS on one codebase, like VetSolo, built with .NET MAUI.' },
+                { name: 'Automations and integrations', body: 'Repetitive tasks become automatic processes, and your systems, spreadsheets and services talk to each other through APIs.' },
+                { name: 'AI agents', body: 'AI assistants and agents connected to your data, with Azure OpenAI, Semantic Kernel and RAG, what I build today for autonomous robots.' },
+                { name: 'APIs and real-time systems', body: 'Back-ends in .NET, Go or Node.js with PostgreSQL, and dashboards that update live over SignalR and WebSocket.' },
+            ],
+            faqTitle: 'Questions',
+            faqs: [
+                { q: 'Do you take on freelance projects?', a: 'Yes. Alongside my work as a software engineer at Robotec Solutions, I have built projects for my own clients since 2025, end to end: from gathering requirements to deploy and upkeep.' },
+                { q: 'What kind of projects do you build?', a: 'Websites and landing pages, web platforms and SaaS, web and mobile apps, APIs, automations, system integrations and AI agents.' },
+                { q: 'Do you work with clients outside São Paulo and abroad?', a: 'Yes. I work remotely with clients across Brazil and abroad, in Portuguese or English.' },
+                { q: 'Which technologies do you use?', a: 'React, Next.js and TypeScript on the front end; C#, .NET, Go and Node.js on the back end; PostgreSQL and other databases; .NET MAUI for apps; Azure OpenAI and Semantic Kernel for AI. The choice follows what the project needs.' },
+                { q: 'How do I get a quote?', a: 'Send me an email about your idea, or message me on LinkedIn. I will reply with the next steps and a proposal.' },
+            ],
         },
         contact: {
             lead: 'Got a product to get off the ground? Write to me.',

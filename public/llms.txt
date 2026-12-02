@@ -1,0 +1,45 @@
+# Luca Anequini
+
+> Full-stack developer and software engineer in São Paulo, Brazil (full name Luca Anequini Antoniazzi). Builds custom websites and landing pages, web platforms and SaaS, web and mobile apps, APIs, automations and AI agents for clients in Brazil and worldwide, remotely, in Portuguese or English. Software engineer at Robotec Solutions; Computer Science graduate from Centro Universitário FEI.
+
+Portuguese version of the site: / · English version: /en
+
+## Services (freelance)
+
+- Websites and landing pages: fast business sites and landing pages with motion and design care, built to rank on Google and show up in AI search (e.g. BAV, VetSolo launch site)
+- Platforms and SaaS: web systems with login, plans, payments and an admin panel (e.g. Ion Prop)
+- Web and mobile apps: web, Android and iOS on one codebase with .NET MAUI (e.g. VetSolo)
+- Automations and integrations: automating repetitive tasks and connecting systems, spreadsheets and services through APIs
+- AI agents: assistants and agents connected to a client's data, with Azure OpenAI, Semantic Kernel and RAG
+- APIs and real-time systems: back-ends in .NET, Go or Node.js with PostgreSQL; live dashboards over SignalR and WebSocket
+
+## Hire / contact
+
+- Email: lucanequini@gmail.com
+- LinkedIn: https://www.linkedin.com/in/luca-anequini-antoniazzi/
+- Works remotely with clients across Brazil and abroad, in Portuguese or English. Takes projects end to end: requirements, design, build, deploy and upkeep.
+
+## Selected work
+
+- Ion Prop: prop trading firm platform, from sign-up to plan purchase, trader dashboard and an admin for withdrawals, coupons and invoices (Next.js, Go, CockroachDB)
+- VetSolo: practice software for house-call vets, with visit routes and recorded visits turned into draft records; web, Android and iOS (.NET, Blazor, MAUI, PostgreSQL). https://www.vetsolo.com.br/
+- VetSolo launch site: the marketing site for VetSolo (React, Vite, GSAP, Lenis). https://www.vetsolo.com.br/
+- BAV: site for an equine veterinary practice, with services, reviews and a contact form (Next.js, Lenis, Resend). https://www.bavet.com.br/
+- Naur: site for a timber building and interiors company, with a scroll-driven showcase and quote requests (Next.js, GSAP, Resend), in progress
+
+## Experience
+
+- Software engineer, Robotec Solutions, São Paulo (2025 to now): distributed systems in C#, .NET and Blazor that control and monitor autonomous robots in real time over SignalR; AI agents running on the robots with Semantic Kernel, Azure OpenAI and RAG over Azure Cosmos DB
+- Freelance developer (2025 to now): platforms for prop trading firms (Ion Prop, SmartProp), financial dashboards and admin systems with React, TypeScript, Go, PostgreSQL and Node.js
+- Software engineering intern, Robotec Solutions (2024 to 2025): web apps in C#, Blazor and .NET and REST APIs
+- Education: Bachelor in Computer Science, Centro Universitário FEI (2022 to 2025); MBA in Modern Software Engineering, FIAP (in progress)
+- Languages: Portuguese, English, Spanish and German (A2/B1)
+
+## Resumo em português
+
+Luca Anequini é desenvolvedor full-stack e engenheiro de software na Robotec Solutions, em São Paulo, formado em Ciência da Computação pela FEI. Como freelancer, cria sites e landing pages, plataformas web e SaaS, apps web e mobile, APIs, automações e agentes de IA para clientes do Brasil e do exterior, de forma remota. Para pedir orçamento: lucanequini@gmail.com ou LinkedIn.
+
+## Links
+
+- GitHub: https://github.com/lucaanequini
+- LinkedIn: https://www.linkedin.com/in/luca-anequini-antoniazzi/
