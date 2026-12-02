@@ -11,12 +11,12 @@ export const About = () => {
     return (
         <>
             <div className="h-auto justify-center w-full px-5 flex flex-col lg:px-20 xl:px-40 lg:gap-y-10" id='bio'>
-                <p className="font-bold text-3xl sm:text-5xl text-blue" data-aos='fade-right'>Bio</p>
+                <h2 className="font-bold text-3xl sm:text-5xl text-blue" data-aos='fade-right'>Bio</h2>
                 <div className="flex flex-col gap-10 items-center justify-center pt-5 sm:flex-row xl:justify-between">
                     <div className="flex items-center w-60 h-60 sm:h-80 sm:w-80" data-aos='fade-right'>
                         <Image
                             src='/bio.jpg'
-                            alt='bio'
+                            alt='Luca Anequini Antoniazzi'
                             height={200}
                             width={200}
                             layout='responsive'

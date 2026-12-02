@@ -29,9 +29,9 @@ export const WorksSection = () => {
     return (
         <>
             <div className="h-auto flex flex-col mt-40 justify-center px-5 lg:px-20 xl:px-40" id='works'>
-                <p className="font-bold text-3xl sm:text-5xl text-blue pb-5" data-aos='fade-right'>
+                <h2 className="font-bold text-3xl sm:text-5xl text-blue pb-5" data-aos='fade-right'>
                     {language === 'en' ? 'Main Works' : 'Principais Trabalhos'}
-                </p>
+                </h2>
                 <div className="flex gap-x-1 items-center justify-center mt-10 sm:hidden" data-aos='zoom-out'>
                     <p className="text-sm text-gray">{language === 'en' ? 'Swipe to see more' : 'Deslize para ver mais'} </p>
                     <ArrowRight className="w-4 h-4 text-gray" />

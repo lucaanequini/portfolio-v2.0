@@ -14,7 +14,7 @@ export const TechStack = () => {
 
     return (
         <div className="flex flex-col justify-center mt-20">
-            <p className="font-bold text-3xl sm:text-5xl text-blue" data-aos='fade-right'>Tech Stack</p>
+            <h2 className="font-bold text-3xl sm:text-5xl text-blue" data-aos='fade-right'>Tech Stack</h2>
             <div data-aos='flip-up'>
                 <div className="w-full flex flex-wrap items-center mt-10 justify-center gap-3">
                     {techIcons.map((icon, index) => (

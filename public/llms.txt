@@ -1,0 +1,32 @@
+# Luca Anequini Antoniazzi
+
+> Software Engineer at Robotec Solutions in São Paulo, Brazil, and Computer Science graduate from FEI (2022-2025). Builds distributed systems with C#, .NET, Blazor and real-time SignalR/WebSocket communication, and full-stack web applications with React, TypeScript, Next.js, Go and PostgreSQL.
+
+## About
+
+- Name: Luca Anequini Antoniazzi (also Luca Antoniazzi)
+- Role: Software Engineer at Robotec Solutions since February 2025; Software Engineering intern there from August 2024 to February 2025
+- Work at Robotec: web applications in C#, Blazor and .NET for controlling and monitoring autonomous robots, real-time communication via SignalR (WebSocket), design and versioning of REST APIs
+- Freelance: web platforms for trading desks, financial dashboards and admin systems with React, TypeScript, Go and PostgreSQL, from requirements to deploy
+- Education: Bachelor in Computer Science, Centro Universitário FEI, São Bernardo do Campo (2022-2025)
+- Location: São Paulo, SP, Brazil
+- Languages: Portuguese (native), English (intermediate/advanced), Spanish (basic), German (A2/B1)
+
+## Skills
+
+C#, .NET, Blazor, SignalR/WebSocket, REST APIs, Go, JavaScript, TypeScript, React, Next.js, Node.js, Python, Java, PostgreSQL, MongoDB, Tailwind CSS, Git and GitHub
+
+## Projects
+
+- SmartProp: platform for managing trading market plans, with plan purchase and performance tracking (TypeScript, React, Next.js, Python, PostgreSQL, Mercado Pago). Live: https://mesasmartprop.com.br/
+- Ecommerce Store: online store with cart, sizes and Stripe checkout (TypeScript, React, Next.js, Stripe). Code: https://github.com/lucaanequini/ecommerce-store
+- Ecommerce Admin: admin panel for products, orders and sales overview (TypeScript, Next.js, Prisma, PostgreSQL)
+- Live Weather: weather app with location search and weather news (TypeScript, React, REST APIs). Code: https://github.com/lucaanequini/live-weather
+- Jotion: Notion clone with notes, images and sharing (React, TypeScript, Convex). Code: https://github.com/lucaanequini/notion-clone
+- OneBitFlix: course streaming platform inspired by Netflix (React, Express, Sequelize, Node.js, PostgreSQL)
+- OneBitX: SpaceX landing pages clone (HTML, SASS). Code: https://github.com/lucaanequini/OneBitX
+
+## Links
+
+- GitHub: https://github.com/lucaanequini
+- LinkedIn: https://www.linkedin.com/in/luca-anequini-antoniazzi/

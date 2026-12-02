@@ -24,9 +24,9 @@ export const ContactSection = () => {
             <div className="mb-40 lg:mb-48" id="contact" />
             <div className="h-auto sm:h-[70vh]" data-aos='fade-right'>
                 <div className="flex flex-col gap-10 sm:gap-32 px-5 lg:px-20 xl:px-40">
-                    <p className="font-bold text-3xl sm:text-5xl text-blue">
+                    <h2 className="font-bold text-3xl sm:text-5xl text-blue">
                         {language === 'en' ? 'Contact' : 'Contato'}
-                    </p>
+                    </h2>
                     <div className="flex flex-col sm:items-center gap-10 sm:grid grid-cols-2 lg:gap-20 xl:gap-32">
                         <div className="flex flex-col gap-y-5">
                             <p className="font-semibold text-2xl sm:text-3xl">

@@ -29,7 +29,7 @@ export const WorkCard = ({ work }: WorkCardProps) => {
                         <p className='text-xs md:text-sm bg-light-blue rounded-full px-1' key={index}>{tech}</p>
                     ))}
                 </div>
-                <p className='font-semibold text-blue text-2xl lg:text-3xl pt-2'>{currentWork.title}</p>
+                <h3 className='font-semibold text-blue text-2xl lg:text-3xl pt-2'>{currentWork.title}</h3>
                 <p className='w-full text-sm lg:text-regular pt-2'>{language === 'en' ? currentWork.descriptionEn : currentWork.descriptionBr}</p>
                 <div className='flex gap-2 mt-5'>
                     {currentWork.link && (
@@ -52,7 +52,7 @@ export const WorkCard = ({ work }: WorkCardProps) => {
             </div>
             <div className='flex items-end justify-end py-3'>
                 <div className='w-[250px] sm:w-[300px]'>
-                    <Image src={currentWork.imgUrl} alt='jotionImg' width={1175} height={783}></Image>
+                    <Image src={currentWork.imgUrl} alt={`${currentWork.title} screenshot`} width={1175} height={783}></Image>
                 </div>
             </div>
         </div >
