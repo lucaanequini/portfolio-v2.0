@@ -1,16 +1,20 @@
-import type { Metadata } from "next";
-import { Poppins } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Inter_Tight, Onest } from "next/font/google";
 import "./globals.css";
-import { Toaster } from "sonner";
 
-const poppins = Poppins({ subsets: ["latin"], weight: ['100', '200', '300', '400', '500', '600', '700'] });
+const display = Inter_Tight({ subsets: ["latin"], weight: ["500", "600", "700"], variable: "--font-display" });
+const text = Onest({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-text" });
 
 export const metadata: Metadata = {
-  title: "Portfolio - Luca",
-  description: "Luca Anequini Antoniazzi professional portfolio",
+  title: "Luca Anequini, desenvolvedor full-stack",
+  description: "Luca Anequini, desenvolvedor full-stack. Produtos web inteiros, da interface à API ao banco de dados.",
   icons: {
     icon: '/logo.svg'
   }
+};
+
+export const viewport: Viewport = {
+  themeColor: "#f5f2ed",
 };
 
 export default function RootLayout({
@@ -19,10 +23,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={`${poppins.className} bg-white dark:bg-bg-gray`}>
+    <html lang="pt-BR" className={`${display.variable} ${text.variable}`}>
+      <body>
         {children}
-        <Toaster />
       </body>
     </html>
   );

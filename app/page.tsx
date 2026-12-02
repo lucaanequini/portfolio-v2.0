@@ -1,37 +1,25 @@
-'use client'
-
-import { Navbar } from "@/components/navbar";
-import { TitleSection } from "@/components/title-section";
-import { About } from "@/components/about";
-import { WorksSection } from "@/components/works/works-section";
-import { CertSection } from "@/components/certs/cert-section";
-import { ContactSection } from "@/components/contact-section";
-import { Footer } from "@/components/footer"
-
-
-import AOS from "aos";
-import "aos/dist/aos.css";
-import { useEffect } from "react";
+import { Nav } from '@/components/site/nav'
+import { Hero } from '@/components/site/hero'
+import { Work } from '@/components/site/work'
+import { About } from '@/components/site/about'
+import { Path } from '@/components/site/path'
+import { Contact } from '@/components/site/contact'
+import { RevealObserver } from '@/components/site/reveal-observer'
+import { PointerFX } from '@/components/site/pointer-fx'
 
 export default function Home() {
-  useEffect(() => {
-    AOS.init({
-      duration: 500,
-    })
-  }, [])
   return (
-    <div>
-      <main className="w-full h-auto overflow-x-hidden">
-        <div className="h-screen flex flex-col" id="home">
-          <Navbar />
-          <TitleSection />
-        </div>
+    <>
+      <Nav />
+      <main>
+        <Hero />
+        <Work />
         <About />
-        <WorksSection />
-        <CertSection />
-        <ContactSection />
-        <Footer />
+        <Path />
+        <Contact />
       </main>
-    </div >
-  );
+      <RevealObserver />
+      <PointerFX />
+    </>
+  )
 }

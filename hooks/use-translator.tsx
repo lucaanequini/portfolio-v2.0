@@ -1,15 +1,15 @@
-import { toast } from 'sonner';
-import { create } from 'zustand';
+import { create } from 'zustand'
 
-type LanguagesType = {
-    language: 'pt-br' | 'en';
-    onChange: (lg: 'pt-br' | 'en') => void;
-};
+import { copy, type Language } from '@/constants/content'
 
-export const useTranslator = create<LanguagesType>((set) => ({
-    language: 'en',
-    onChange: (lg) => {
-        set({ language: lg === 'en' ? 'pt-br' : 'en' });
-        toast.success(lg === 'en' ? 'Linguagem alterada para PT-BR com sucesso!' : 'Language changed to EN successfully!');
-    },
-}));
+type LanguageStore = {
+    language: Language
+    toggle: () => void
+}
+
+export const useTranslator = create<LanguageStore>((set) => ({
+    language: 'pt',
+    toggle: () => set((state) => ({ language: state.language === 'pt' ? 'en' : 'pt' })),
+}))
+
+export const useCopy = () => copy[useTranslator((state) => state.language)]
