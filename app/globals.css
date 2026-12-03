@@ -385,8 +385,6 @@ html.has-cursor, html.has-cursor * { cursor: none !important; }
 .cursor[data-state="link"] span { scale: 3.2; }
 .cursor[data-state="screen"] span { scale: 6; }
 .cursor[data-state="gone"] { opacity: 0; }
-/* A soft light that follows the pointer across a project's screens while they tilt */
-.case-devices::after { content: ""; position: absolute; z-index: 3; inset: 0; pointer-events: none; background: radial-gradient(circle at var(--gx, 50%) var(--gy, 50%), rgba(255, 255, 255, 0.45) 0%, rgba(255, 255, 255, 0) 38%); mix-blend-mode: soft-light; opacity: var(--glare, 0); transition: opacity 400ms ease; }
 
 /* ---------- Keyframes ---------- */
 @keyframes glow-a { to { transform: translate(-30%, 25%) scale(1.2); } }

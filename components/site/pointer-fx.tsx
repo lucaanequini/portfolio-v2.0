@@ -10,7 +10,7 @@ const magnets = [
     { selector: '.pill, .nav-lang, .nav-mark', pull: 0.35 },
 ]
 
-// Mouse only: a cursor of our own, pills that lean toward it, and project screens that tilt under it with a glare.
+// Mouse only: a cursor of our own, pills that lean toward it, and project screens that tilt under it.
 // The tilt sits on .case-rig and .card, never on a box that moves by the translate property: GSAP would overwrite it
 // Everything is delegated from the document, so elements that mount later (a language switch, the menu) join in
 export function PointerFX() {
@@ -68,19 +68,13 @@ export function PointerFX() {
             }
 
             const nextScreen = target?.closest<HTMLElement>('.featured .case-rig, .card') ?? null
-            if (screen && screen !== nextScreen) {
-                tiltOf(screen)(0, 0)
-                screen.style.setProperty('--glare', '0')
-            }
+            if (screen && screen !== nextScreen) tiltOf(screen)(0, 0)
             screen = nextScreen
             if (screen) {
                 const box = screen.getBoundingClientRect()
                 const nx = (event.clientX - box.left) / box.width
                 const ny = (event.clientY - box.top) / box.height
                 tiltOf(screen)((0.5 - ny) * 8, (nx - 0.5) * 10)
-                screen.style.setProperty('--gx', `${(nx * 100).toFixed(1)}%`)
-                screen.style.setProperty('--gy', `${(ny * 100).toFixed(1)}%`)
-                screen.style.setProperty('--glare', '1')
             }
 
             cursor.dataset.state = screen ? 'screen' : target?.closest('a, button') ? 'link' : ''
