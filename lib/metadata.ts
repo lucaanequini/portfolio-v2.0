@@ -46,7 +46,11 @@ export function buildMetadata(language: Language): Metadata {
       googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
     },
     icons: {
-      icon: '/logo.svg'
+      icon: [
+        { url: '/favicon.ico', sizes: 'any' },
+        { url: '/icon.png', type: 'image/png', sizes: '512x512' },
+      ],
+      apple: '/apple-touch-icon.png',
     },
     category: 'technology',
   };
